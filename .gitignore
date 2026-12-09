@@ -1,0 +1,25 @@
+# Builds y caches
+build/
+.gradle/
+.kotlin/
+.externalNativeBuild/
+.cxx/
+captures/
+
+# Configuración local de cada máquina
+local.properties
+.idea/
+*.iml
+.DS_Store
+
+# APKs y claves de firma
+*.apk
+*.aab
+*.jks
+*.keystore
+
+# Capturas de las herramientas de prueba
+tools/shots/
+
+# Especificación de trabajo (no es parte del código)
+PROMPT.md

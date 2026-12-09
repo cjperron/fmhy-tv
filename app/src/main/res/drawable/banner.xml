@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Banner del launcher de Android TV (proporción 16:9, 320x180).
+  Ícono de TV + "FMHY" en letras de bloque, todo vectorial.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+
+    <!-- Fondo -->
+    <path
+        android:fillColor="#FF0A0E13"
+        android:pathData="M0,0 h320 v180 h-320 z" />
+    <path
+        android:fillColor="#FF141A22"
+        android:pathData="M0,150 h320 v30 h-320 z" />
+
+    <!-- TV -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FF00E5FF"
+        android:strokeWidth="6"
+        android:pathData="M32,52 h76 a6,6 0 0 1 6,6 v52 a6,6 0 0 1 -6,6 h-76 a6,6 0 0 1 -6,-6 v-52 a6,6 0 0 1 6,-6 z" />
+    <path
+        android:fillColor="#FF00E5FF"
+        android:pathData="M60,68 L86,84 L60,100 Z" />
+    <path
+        android:fillColor="#FF00E5FF"
+        android:pathData="M52,124 h36 v5 h-36 z" />
+
+    <!-- F -->
+    <path
+        android:fillColor="#FFE6EDF3"
+        android:pathData="M136,60 h8 v48 h-8 z M136,60 h32 v8 h-32 z M136,80 h26 v8 h-26 z" />
+    <!-- M -->
+    <path
+        android:fillColor="#FFE6EDF3"
+        android:pathData="M178,60 h8 v48 h-8 z M202,60 h8 v48 h-8 z M178,60 h32 v8 h-32 z M190,68 h8 v20 h-8 z" />
+    <!-- H -->
+    <path
+        android:fillColor="#FFE6EDF3"
+        android:pathData="M220,60 h8 v48 h-8 z M244,60 h8 v48 h-8 z M220,80 h32 v8 h-32 z" />
+    <!-- Y -->
+    <path
+        android:fillColor="#FFE6EDF3"
+        android:pathData="M262,60 h8 v20 h-8 z M286,60 h8 v20 h-8 z M262,80 h32 v8 h-32 z M274,88 h8 v20 h-8 z" />
+
+    <!-- Subrayado "TV" -->
+    <path
+        android:fillColor="#FF00E5FF"
+        android:pathData="M136,118 h158 v4 h-158 z" />
+</vector>
