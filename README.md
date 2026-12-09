@@ -15,6 +15,7 @@ Requisitos: **JDK 17 o 21** para ejecutar Gradle (Gradle 8.13 no corre sobre JDK
 #    instala el SDK en $ANDROID_HOME o ~/Android/Sdk y crea local.properties. Se puede repetir sin problema.
 ./setup.sh                 # solo para compilar
 ./setup.sh --emulator      # además el emulador, la imagen de Android TV y el AVD fmhy_tv (para launch-tv.sh)
+./setup.sh --uninstall     # deshace todo y deja el repo como recién clonado (lista lo que borra y pide confirmación)
 
 # A mano: export JAVA_HOME=<JDK 17/21> y export ANDROID_HOME=<SDK> (o local.properties con sdk.dir=...)
 
@@ -36,6 +37,16 @@ firma con la clave de debug de esta PC (`~/.config/.android/debug.keystore` o `~
 que `adb install -r` la instala encima de la debug sin desinstalar y conserva los ajustes. Desde
 otra PC (otra clave) hay que desinstalar primero. Las herramientas de `tools/` solo funcionan con la
 debug.
+
+**Desinstalar:** `./setup.sh --uninstall` borra lo compilado y las capturas del repo, `local.properties`,
+el Android SDK, el JDK que haya bajado, todo lo que bajó Gradle en `~/.gradle` (salvo tu
+`gradle.properties` e `init.d`, de los que solo saca la línea que agregó el setup), el emulador con su
+AVD y el estado de las herramientas de Android (`~/.android`, `~/.config/.android`). Antes frena el
+emulador, adb y los daemons de Gradle que corran desde ahí. El SDK y `~/.gradle` los comparten
+Android Studio y otros proyectos. Además, como se borran las claves de adb y de firma, la TV va a
+pedir autorizar la PC otra vez, y para instalar un APK nuevo hay que hacer antes
+`adb uninstall com.fmhytv`. No toca los archivos sin versionar que sean tuyos, la app instalada en la
+TV ni la config de tu shell. Con `--yes` no pide confirmación.
 
 ### Instalar en una TV física (Android TV / Google TV / Chromecast con Google TV)
 
